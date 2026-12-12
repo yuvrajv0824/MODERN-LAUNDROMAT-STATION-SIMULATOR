@@ -1,0 +1,10 @@
+exp/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.venv/
+.idea/
+*.iml
+*.log
+.DS_Store

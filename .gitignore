@@ -1,8 +1,8 @@
-exp/
 __pycache__/
 *.py[cod]
 *.db
 *.sqlite3
+app/db/*.db
 .venv/
 .idea/
 *.iml
